@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="4" failed="4" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-19T18:28:44 EDT" name="Suite" finished-at="2025-09-19T18:35:29 EDT" duration-ms="404555">
+    <groups>
+    </groups>
+    <test started-at="2025-09-19T18:28:44 EDT" name="GoogleDevice1Test" finished-at="2025-09-19T18:32:07 EDT" duration-ms="203051">
+      <class name="testCasesAndroid.CompletePurchase">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.CompletePurchase@3b69e7d1]" started-at="2025-09-19T18:30:42 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:30:59 EDT" duration-ms="16943" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Medium Phone API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="CompletePurchaseTest()[pri:0, instance:testCasesAndroid.CompletePurchase@3b69e7d1]" started-at="2025-09-19T18:30:59 EDT" name="CompletePurchaseTest" finished-at="2025-09-19T18:32:05 EDT" duration-ms="66050" status="FAIL">
+          <exception class="io.appium.java_client.NoSuchContextException">
+            <message>
+              <![CDATA[No Chromedriver found that can automate Chrome '133.0.6943'. You could also try to enable automated chromedrivers download as a possible workaround.
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [06389e29-b608-40cc-b6bd-cbd1c66f1ae9, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Medium Phone API 36, platformName: ANDROID, systemPort: 8200}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8200, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 06389e29-b608-40cc-b6bd-cbd1c66f1ae9]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.appium.java_client.NoSuchContextException: No Chromedriver found that can automate Chrome '133.0.6943'. You could also try to enable automated chromedrivers download as a possible workaround.
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [06389e29-b608-40cc-b6bd-cbd1c66f1ae9, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Medium Phone API 36, platformName: ANDROID, systemPort: 8200}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8200, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 06389e29-b608-40cc-b6bd-cbd1c66f1ae9
+at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:47)
+at pageObjectsAndroid.BasePage.switchContext(BasePage.java:62)
+at testCasesAndroid.CompletePurchase.CompletePurchaseTest(CompletePurchase.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.openqa.selenium.WebDriverException: No Chromedriver found that can automate Chrome '133.0.6943'. You could also try to enable automated chromedrivers download as a possible workaround.
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [06389e29-b608-40cc-b6bd-cbd1c66f1ae9, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Medium Phone API 36, platformName: ANDROID, systemPort: 8200}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8200, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 06389e29-b608-40cc-b6bd-cbd1c66f1ae9
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:225)
+at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:44)
+... 18 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.appium.java_client.NoSuchContextException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CompletePurchaseTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.CompletePurchase@3b69e7d1]" started-at="2025-09-19T18:32:05 EDT" name="tearDown" finished-at="2025-09-19T18:32:07 EDT" duration-ms="2138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.CompletePurchase -->
+      <class name="testCasesAndroid.ValidateToastMessage">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.ValidateToastMessage@7586beff]" started-at="2025-09-19T18:30:10 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:30:29 EDT" duration-ms="18866" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Medium Phone API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCasesAndroid.ValidateToastMessage@7586beff]" started-at="2025-09-19T18:30:29 EDT" name="ValidateToastMessageTest" finished-at="2025-09-19T18:30:40 EDT" duration-ms="10845" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[The element 'By.xpath: (//android.widget.Toast)[1]' does not exist in DOM anymore
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e7641c22-7247-41cd-a538-23820f78c136, getElementAttribute {name=name, id=9ef5bc5c-29a0-4c16-8f6d-ba31c7db7f92}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Medium Phone API 36, platformName: ANDROID, systemPort: 8200}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8200, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Element: [[AndroidDriver:  on ANDROID (e7641c22-7247-41cd-a538-23820f78c136)] -> xpath: (//android.widget.Toast)[1]]
+Session ID: e7641c22-7247-41cd-a538-23820f78c136]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: The element 'By.xpath: (//android.widget.Toast)[1]' does not exist in DOM anymore
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e7641c22-7247-41cd-a538-23820f78c136, getElementAttribute {name=name, id=9ef5bc5c-29a0-4c16-8f6d-ba31c7db7f92}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Medium Phone API 36, platformName: ANDROID, systemPort: 8200}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8200, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Element: [[AndroidDriver:  on ANDROID (e7641c22-7247-41cd-a538-23820f78c136)] -> xpath: (//android.widget.Toast)[1]]
+Session ID: e7641c22-7247-41cd-a538-23820f78c136
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.getAttribute(RemoteWebElement.java:149)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at io.appium.java_client.pagefactory.ElementInterceptor.getObject(ElementInterceptor.java:42)
+at io.appium.java_client.pagefactory.interceptors.InterceptorOfASingleElement.call(InterceptorOfASingleElement.java:78)
+at io.appium.java_client.proxy.Interceptor.intercept(Interceptor.java:78)
+at org.openqa.selenium.remote.RemoteWebElement$ByteBuddy$7PhetxwQ.getAttribute(Unknown Source)
+at pageObjectsAndroid.HomePage.getToastMsg(HomePage.java:70)
+at testCasesAndroid.ValidateToastMessage.ValidateToastMessageTest(ValidateToastMessage.java:16)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateToastMessageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.ValidateToastMessage@7586beff]" started-at="2025-09-19T18:30:40 EDT" name="tearDown" finished-at="2025-09-19T18:30:42 EDT" duration-ms="2169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.ValidateToastMessage -->
+      <class name="testCasesAndroid.LetsShop">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.LetsShop@4c12331b]" started-at="2025-09-19T18:29:31 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:29:58 EDT" duration-ms="26872" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Medium Phone API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LetsShopTest()[pri:0, instance:testCasesAndroid.LetsShop@4c12331b]" started-at="2025-09-19T18:29:58 EDT" name="LetsShopTest" finished-at="2025-09-19T18:30:08 EDT" duration-ms="10198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LetsShopTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.LetsShop@4c12331b]" started-at="2025-09-19T18:30:08 EDT" name="tearDown" finished-at="2025-09-19T18:30:10 EDT" duration-ms="1849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.LetsShop -->
+      <class name="testCasesAndroid.TermsAndConditions">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.TermsAndConditions@22ff4249]" started-at="2025-09-19T18:28:44 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:29:01 EDT" duration-ms="17348" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Medium Phone API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCasesAndroid.TermsAndConditions@22ff4249]" started-at="2025-09-19T18:29:01 EDT" name="TermsAndConditionsTest" finished-at="2025-09-19T18:29:30 EDT" duration-ms="28127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TermsAndConditionsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.TermsAndConditions@22ff4249]" started-at="2025-09-19T18:29:30 EDT" name="tearDown" finished-at="2025-09-19T18:29:31 EDT" duration-ms="1523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.TermsAndConditions -->
+    </test> <!-- GoogleDevice1Test -->
+    <test started-at="2025-09-19T18:32:07 EDT" name="GoogleDevice2Test" finished-at="2025-09-19T18:35:29 EDT" duration-ms="201275">
+      <class name="testCasesAndroid.CompletePurchase">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.CompletePurchase@7817fd62]" started-at="2025-09-19T18:34:11 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:34:24 EDT" duration-ms="12950" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Pixel 6 API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="CompletePurchaseTest()[pri:0, instance:testCasesAndroid.CompletePurchase@7817fd62]" started-at="2025-09-19T18:34:24 EDT" name="CompletePurchaseTest" finished-at="2025-09-19T18:35:26 EDT" duration-ms="62189" status="FAIL">
+          <exception class="io.appium.java_client.NoSuchContextException">
+            <message>
+              <![CDATA[No Chromedriver found that can automate Chrome '133.0.6943'. You could also try to enable automated chromedrivers download as a possible workaround.
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [ae1f3a3b-7fb0-4264-8fbd-f9f5436f0b9d, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Pixel 6 API 36, platformName: ANDROID, systemPort: 8201}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8201, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: ae1f3a3b-7fb0-4264-8fbd-f9f5436f0b9d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.appium.java_client.NoSuchContextException: No Chromedriver found that can automate Chrome '133.0.6943'. You could also try to enable automated chromedrivers download as a possible workaround.
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [ae1f3a3b-7fb0-4264-8fbd-f9f5436f0b9d, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Pixel 6 API 36, platformName: ANDROID, systemPort: 8201}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8201, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: ae1f3a3b-7fb0-4264-8fbd-f9f5436f0b9d
+at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:47)
+at pageObjectsAndroid.BasePage.switchContext(BasePage.java:62)
+at testCasesAndroid.CompletePurchase.CompletePurchaseTest(CompletePurchase.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.openqa.selenium.WebDriverException: No Chromedriver found that can automate Chrome '133.0.6943'. You could also try to enable automated chromedrivers download as a possible workaround.
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [ae1f3a3b-7fb0-4264-8fbd-f9f5436f0b9d, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Pixel 6 API 36, platformName: ANDROID, systemPort: 8201}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8201, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: ae1f3a3b-7fb0-4264-8fbd-f9f5436f0b9d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:225)
+at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:44)
+... 18 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.appium.java_client.NoSuchContextException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CompletePurchaseTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.CompletePurchase@7817fd62]" started-at="2025-09-19T18:35:26 EDT" name="tearDown" finished-at="2025-09-19T18:35:29 EDT" duration-ms="2769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.CompletePurchase -->
+      <class name="testCasesAndroid.ValidateToastMessage">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.ValidateToastMessage@510f3d34]" started-at="2025-09-19T18:33:44 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:33:59 EDT" duration-ms="15137" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Pixel 6 API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCasesAndroid.ValidateToastMessage@510f3d34]" started-at="2025-09-19T18:33:59 EDT" name="ValidateToastMessageTest" finished-at="2025-09-19T18:34:09 EDT" duration-ms="10023" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[The element 'By.xpath: (//android.widget.Toast)[1]' does not exist in DOM anymore
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [5f7776ac-125f-4af5-bd5c-5a7f263ca8c3, getElementAttribute {name=name, id=8c3c3784-df1b-41cc-979f-3239dbabf0df}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Pixel 6 API 36, platformName: ANDROID, systemPort: 8201}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8201, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Element: [[AndroidDriver:  on ANDROID (5f7776ac-125f-4af5-bd5c-5a7f263ca8c3)] -> xpath: (//android.widget.Toast)[1]]
+Session ID: 5f7776ac-125f-4af5-bd5c-5a7f263ca8c3]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: The element 'By.xpath: (//android.widget.Toast)[1]' does not exist in DOM anymore
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [5f7776ac-125f-4af5-bd5c-5a7f263ca8c3, getElementAttribute {name=name, id=8c3c3784-df1b-41cc-979f-3239dbabf0df}]
+Capabilities {appium:app: C:\Workspaces\April2025Batc..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Workspaces\April2025Batc..., automationName: UIAutomator2, deviceName: Pixel 6 API 36, platformName: ANDROID, systemPort: 8201}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 128, appium:systemPort: 8201, appium:takesScreenshot: true, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Element: [[AndroidDriver:  on ANDROID (5f7776ac-125f-4af5-bd5c-5a7f263ca8c3)] -> xpath: (//android.widget.Toast)[1]]
+Session ID: 5f7776ac-125f-4af5-bd5c-5a7f263ca8c3
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.getAttribute(RemoteWebElement.java:149)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at io.appium.java_client.pagefactory.ElementInterceptor.getObject(ElementInterceptor.java:42)
+at io.appium.java_client.pagefactory.interceptors.InterceptorOfASingleElement.call(InterceptorOfASingleElement.java:78)
+at io.appium.java_client.proxy.Interceptor.intercept(Interceptor.java:78)
+at org.openqa.selenium.remote.RemoteWebElement$ByteBuddy$bBLbMuJm.getAttribute(Unknown Source)
+at pageObjectsAndroid.HomePage.getToastMsg(HomePage.java:70)
+at testCasesAndroid.ValidateToastMessage.ValidateToastMessageTest(ValidateToastMessage.java:16)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateToastMessageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.ValidateToastMessage@510f3d34]" started-at="2025-09-19T18:34:09 EDT" name="tearDown" finished-at="2025-09-19T18:34:11 EDT" duration-ms="1587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.ValidateToastMessage -->
+      <class name="testCasesAndroid.LetsShop">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.LetsShop@6ad82709]" started-at="2025-09-19T18:33:12 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:33:32 EDT" duration-ms="19718" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Pixel 6 API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LetsShopTest()[pri:0, instance:testCasesAndroid.LetsShop@6ad82709]" started-at="2025-09-19T18:33:32 EDT" name="LetsShopTest" finished-at="2025-09-19T18:33:42 EDT" duration-ms="10677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LetsShopTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.LetsShop@6ad82709]" started-at="2025-09-19T18:33:42 EDT" name="tearDown" finished-at="2025-09-19T18:33:44 EDT" duration-ms="1381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.LetsShop -->
+      <class name="testCasesAndroid.TermsAndConditions">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCasesAndroid.TermsAndConditions@61322f9d]" started-at="2025-09-19T18:32:07 EDT" name="ConfigureAppium" finished-at="2025-09-19T18:32:42 EDT" duration-ms="34396" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Pixel 6 API 36]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCasesAndroid.TermsAndConditions@61322f9d]" started-at="2025-09-19T18:32:42 EDT" name="TermsAndConditionsTest" finished-at="2025-09-19T18:33:10 EDT" duration-ms="27923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TermsAndConditionsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCasesAndroid.TermsAndConditions@61322f9d]" started-at="2025-09-19T18:33:10 EDT" name="tearDown" finished-at="2025-09-19T18:33:12 EDT" duration-ms="2496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCasesAndroid.TermsAndConditions -->
+    </test> <!-- GoogleDevice2Test -->
+  </suite> <!-- Suite -->
+</testng-results>

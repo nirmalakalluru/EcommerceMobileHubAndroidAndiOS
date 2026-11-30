@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">-->
+<suite thread-count="1" name="Suite" parallel="true">
+  <test  name="GoogleDevice1Test">
+<!--  <parameter name="deviceName"  value="emulator-5554"/>-->
+   <parameter name="deviceName"  value="Medium Phone API 36"/>
+  <parameter name="systemPort"  value="8200"/>
+    <classes>
+      
+    
+      <class name="testCasesAndroid.TermsAndConditions"/>
+      <class name="testCasesAndroid.LetsShop"/>
+      <class name="testCasesAndroid.ValidateToastMessage"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  
+  <test  name="GoogleDevice2Test">
+<!--  <parameter name="deviceName"  value="emulator-5556"/>-->
+  <parameter name="deviceName"  value="Pixel 6 API 36"/>
+  <parameter name="systemPort"  value="8201"/>
+    <classes>
+    <class name="testCasesAndroid.TermsAndConditions"/>
+      <class name="testCasesAndroid.LetsShop"/>
+      <class name="testCasesAndroid.ValidateToastMessage"/>
+    </classes>
+  </test>  
+  
+<!--  <test  name="iOSDevice1Test">
+  <parameter name="deviceName"  value="simulator-5554"/>
+    <classes>
+      <class name="testCasesiOS.LaunchApp"/>
+    </classes>
+  </test>  -->
+  
+</suite> <!-- Suite -->
